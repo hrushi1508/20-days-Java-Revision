@@ -1,0 +1,67 @@
+You are developing a small console-based Order Processing System for a retail store.
+The system should accept customer order details, calculate the total cost with tax,
+and handle any input or calculation errors gracefully.
+
+Requirements:
+
+Input/Output Handling:
+
+Prompt the user to enter:
+
+Customer name (String)
+
+Product name (String)
+
+Quantity (int)
+
+Unit price (double)
+
+Display a detailed bill summary with total cost.
+
+Core Java Syntax & Control Statements:
+
+Use variables, data types, and operators appropriately.
+
+Include control flow (like an if statement) to:
+
+Apply a 10% discount if quantity > 10.
+
+Otherwise, show the regular price.
+
+Methods:
+
+Implement the following methods:
+
+double calculateTotal(int qty, double price)
+
+void printBill(String customer, String product, int qty, double price, double total)
+
+Exception Handling:
+
+Handle:
+
+Invalid number format exceptions when reading quantity or price.
+
+Any unexpected runtime errors (using try-catch-finally).
+
+
+
+Example:
+
+=== Order Processing System ===
+Enter customer name: Hrushikesh
+Enter product name: Laptop Stand
+Enter quantity: 12
+Enter unit price: 599.99
+
+Calculating bill...
+
+Customer: Hrushikesh
+Product: Laptop Stand
+Quantity: 12
+Unit Price: 599.99
+Discount Applied: 10%
+Total (after tax): ₹6,471.89
+
+Thank you for shopping with us!
+

@@ -1,0 +1,70 @@
+You are designing a simplified Banking System for a fintech 
+startup. The system should manage different types of bank 
+accounts (like Savings and Current accounts), allow deposits 
+and withdrawals, and display account summaries. The design must 
+use OOP principles properly.
+
+
+Functional Requirements:
+
+Core Class: BankAccount
+
+Attributes (use encapsulation):
+
+accountNumber (String)
+
+accountHolderName (String)
+
+balance (double)
+
+Provide getters and setters.
+
+Use a constructor to initialize new accounts.
+
+Include methods:
+
+deposit(double amount)
+
+withdraw(double amount) → Throw an exception if insufficient balance.
+
+displayAccountInfo() (prints account details)
+
+Inheritance & Polymorphism:
+
+Create subclasses:
+
+SavingsAccount → Has an extra attribute interestRate.
+
+CurrentAccount → Has an overdraft limit.
+
+Override withdraw() in both subclasses with their own rules.
+
+Savings: Cannot withdraw below ₹500.
+
+Current: Can withdraw up to the overdraft limit.
+
+Demonstrate polymorphism by calling overridden methods using a BankAccount reference.
+
+Abstraction & Interfaces:
+
+Create an interface Transaction with methods:
+
+void deposit(double amount)
+
+void withdraw(double amount)
+
+BankAccount should implement Transaction.
+
+Exception Handling:
+
+Define a custom exception InsufficientFundsException.
+
+Use it in withdraw() to handle low balance or overdraft issues.
+
+Main Class (BankDemo):
+
+Create objects of both SavingsAccount and CurrentAccount.
+
+Perform a few transactions and display results.
+
+Show polymorphic behavior.
